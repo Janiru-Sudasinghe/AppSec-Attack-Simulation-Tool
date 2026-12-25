@@ -173,33 +173,7 @@ Open the [live launch page](https://janiru-sudasinghe.github.io/AppSec-Attack-Si
 Other browsers, real phones and accessibility have not been tested.
 
 ## Screenshots and Demo
-**AiTM Phishing**
-
-![Screenshot of the AiTM Phishing simulation](assets/screenshots/aitm-phishing.png)
-
-**Credential Stuffing**
-
-![Screenshot of the Credential Stuffing simulation](assets/screenshots/credential-stuffing.png)
-
-**Cross-Site Scripting (XSS)**
-
-![Screenshot of the Cross-Site Scripting (XSS) simulation](assets/screenshots/xss.png)
-
-**DoS and DDoS**
-
-![Screenshot of the DoS and DDoS simulation](assets/screenshots/dos-ddos.png)
-
-**Man in the Middle**
-
-![Screenshot of the Man in the Middle simulation](assets/screenshots/mitm.png)
-
-**SQL Injection**
-
-![Screenshot of the SQL Injection simulation](assets/screenshots/sql-injection.png)
-
-**Trojan Horse**
-
-![Screenshot of the Trojan Horse simulation](assets/screenshots/trojan-horse.png)
+See the animated stage diagrams under [Overview](#overview), each with a link to run that simulation live.
 
 ## Troubleshooting
 | Symptom | Cause | Fix |
