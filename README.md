@@ -238,7 +238,7 @@ Suggested further reading (not used as sources when building):
 - [RFC 4987: SYN flooding](https://www.rfc-editor.org/rfc/rfc4987)
 
 ## Author
-**Janiru Sudasinghe** · [GitHub](https://github.com/Janiru-Sudasinghe) · [LinkedIn](https://www.linkedin.com/in/janiru-sudasinghe-7182b7186/)
+**Janiru Sudasinghe**: [GitHub](https://github.com/Janiru-Sudasinghe) · [LinkedIn](https://www.linkedin.com/in/janiru-sudasinghe/)
 
 ## License
-[MIT](LICENSE)
+Released under the [MIT License](LICENSE).
