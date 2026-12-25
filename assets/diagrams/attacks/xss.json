@@ -1,0 +1,1 @@
+{"steps": [{"name": "Normal page"}, {"name": "Unsafe output"}, {"name": "Payload injection"}, {"name": "Script execution"}, {"name": "Session hijack"}, {"name": "Encoding and CSP"}]}

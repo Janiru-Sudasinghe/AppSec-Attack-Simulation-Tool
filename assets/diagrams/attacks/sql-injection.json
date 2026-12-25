@@ -1,0 +1,1 @@
+{"steps": [{"name": "Normal search"}, {"name": "Unsafe query"}, {"name": "Union exfiltration"}, {"name": "Blind SQLi"}, {"name": "Time-based SQLi"}, {"name": "Prepared queries"}]}

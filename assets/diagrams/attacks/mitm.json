@@ -1,0 +1,1 @@
+{"steps": [{"name": "Normal routing"}, {"name": "ARP poisoning"}, {"name": "Packet sniffing"}, {"name": "SSL stripping"}, {"name": "Credential capture"}, {"name": "HSTS and DAI"}]}

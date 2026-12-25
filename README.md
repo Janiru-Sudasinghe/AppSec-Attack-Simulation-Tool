@@ -1,173 +1,244 @@
-<div align="center">
+# Cyber Attack Simulation Suite
 
-# 🛡️ Cyber Attack Simulation Suite
+> Seven browser-based, step-by-step simulations that show how common cyber attacks work.
 
-### Interactive, Front-End Security Awareness & Training Platform
+![Status](https://img.shields.io/badge/status-in%20progress-yellow) ![License](https://img.shields.io/badge/license-MIT-blue) ![Stack](https://img.shields.io/badge/stack-HTML%20CSS%20JS-informational)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/status-active-success.svg)]()
-[![Made with HTML/CSS/JS](https://img.shields.io/badge/stack-HTML%20%7C%20CSS%20%7C%20JS-blue.svg)]()
-[![Purpose](https://img.shields.io/badge/purpose-education%20%26%20awareness-critical.svg)]()
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
+![Animated project flow](assets/diagrams/flow.svg)
 
-*A curated collection of static, browser-based simulations that recreate the visual and behavioral patterns of real-world cyber attacks - built to train, educate, and raise awareness, without any real-world risk.*
+## Table of Contents
+- [Overview](#overview)
+- [Objectives](#objectives)
+- [Architecture](#architecture)
+- [Workflow](#workflow)
+- [Tech Stack](#tech-stack)
+- [Repository Structure](#repository-structure)
+- [Prerequisites](#prerequisites)
+- [Setup Guide](#setup-guide)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [Detections and MITRE ATT&CK Mapping](#detections-and-mitre-attck-mapping)
+- [Testing and Results](#testing-and-results)
+- [Screenshots and Demo](#screenshots-and-demo)
+- [Troubleshooting](#troubleshooting)
+- [Security and Ethics](#security-and-ethics)
+- [Lessons Learned](#lessons-learned)
+- [Roadmap](#roadmap)
+- [References](#references)
+- [Author](#author)
+- [License](#license)
 
-[Overview](#-overview) • [Simulations](#-simulations-included) • [Architecture](#-architecture) • [Getting Started](#-getting-started) • [Security Model](#-security-model) • [Ethics](#️-ethical-use--disclaimer)
+## Overview
+A personal, solo project that shows how common attacks unfold, with a graphical view and step-by-step explanations. I built it to understand these attacks, including ones I did not know well, and to prepare for attacks I may face in future. It is also for anyone new to them.
 
-</div>
+**Status:** in progress (seven simulations; more may be added). **Started:** 29 August 2026 (date of the first commit). **Role:** sole author.
 
----
+**Simulations:**
 
-> ⚠️ **Disclaimer:** These pages are non-functional mockups. They do not collect, store, or transmit any real credentials or personal data, and they are not connected to any backend, database, or third-party service. This repository must not be used to deceive real users, to impersonate real organizations, or for any unauthorized or illegal activity. See [Ethical Use & Disclaimer](#️-ethical-use--disclaimer) below.
+### AiTM Phishing
+A reverse proxy sits between the victim and the real sign-in page and takes the session after MFA.
 
----
+![Animated 3D stages of the AiTM Phishing attack](assets/diagrams/attacks/aitm-phishing.svg)
 
-## 📖 Overview
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/AiTM%20Phishing%20Attack/index.html)** · ATT&CK: [T1583.001](https://attack.mitre.org/techniques/T1583/001/), [T1566.002](https://attack.mitre.org/techniques/T1566/002/), [T1557](https://attack.mitre.org/techniques/T1557/), [T1111](https://attack.mitre.org/techniques/T1111/), [T1539](https://attack.mitre.org/techniques/T1539/), [T1550.004](https://attack.mitre.org/techniques/T1550/004/)
 
-This repository showcases interactive, front-end-only recreations of attack scenarios that security teams commonly use to train employees on how to recognize threats. Each simulation is a self-contained HTML page that visually mimics a real-world attack vector without performing any actual malicious action.
+### Credential Stuffing
+Passwords leaked elsewhere are replayed automatically against a login API.
 
-Typical use cases:
-- Security awareness training demos
-- Classroom / workshop teaching aids
-- Portfolio pieces demonstrating front-end and security-concept skills
-- UI/UX reference for building real phishing-awareness platforms
+![Animated 3D stages of the Credential Stuffing attack](assets/diagrams/attacks/credential-stuffing.svg)
 
-## 🏗️ Architecture
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/Credential%20Stuffing/index.html)** · ATT&CK: [T1110.004](https://attack.mitre.org/techniques/T1110/004/), [T1090](https://attack.mitre.org/techniques/T1090/), [T1078](https://attack.mitre.org/techniques/T1078/)
 
-The suite follows a **static, client-only architecture** - a deliberate design choice that removes any possibility of real data capture or transmission.
+### Cross-Site Scripting (XSS)
+Unencoded user input becomes script in another visitor's browser.
 
-```
-┌──────────────────────────────────────────────────────┐
-│                     Browser (Client)                 │
-│                                                      │
-│   ┌───────────────┐    ┌───────────────┐             │
-│   │  index.html   │───▶│  Simulation   │            │
-│   │ (launch page) │    │    Pages      │             │
-│   └───────────────┘    └───────┬───────┘             │
-│                                 │                    │
-│                         ┌───────▼───────┐            │
-│                         │  Local JS     │            │
-│                         │  (UI logic,   │            │
-│                         │  no network   │            │
-│                         │  calls)       │            │
-│                         └───────────────┘            │
-│                                                      │
-│     ❌ No server   ❌ No database   ❌ No API      │
-└──────────────────────────────────────────────────────┘
-```
+![Animated 3D stages of the Cross-Site Scripting (XSS) attack](assets/diagrams/attacks/xss.svg)
 
-**Design principles:**
-- **Zero data persistence** - no `localStorage`, cookies, or form submission endpoints capture input.
-- **Sandboxed by design**  - simulation is a self-contained page with no cross-origin requests.
-- **Framework-free** - dependency-free vanilla JS keeps the codebase auditable line-by-line.
-- **Fidelity for training value** - visual accuracy is prioritized so trainees learn to spot *real* red flags (spoofed domains, urgency cues, mismatched branding).
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/Cross%20Site%20Scripting%20%28XSS%29/index.html)** · ATT&CK: [T1190](https://attack.mitre.org/techniques/T1190/), [T1059.007](https://attack.mitre.org/techniques/T1059/007/), [T1539](https://attack.mitre.org/techniques/T1539/)
 
-## 🛠️ Tech Stack
+### DoS and DDoS
+A botnet exhausts connections, bandwidth and threads.
 
-| Layer | Technology | Purpose |
+![Animated 3D stages of the DoS and DDoS attack](assets/diagrams/attacks/dos-ddos.svg)
+
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/DOS%20and%20DDOS/index.html)** · ATT&CK: [T1583.005](https://attack.mitre.org/techniques/T1583/005/), [T1499.001](https://attack.mitre.org/techniques/T1499/001/), [T1498.002](https://attack.mitre.org/techniques/T1498/002/), [T1499.002](https://attack.mitre.org/techniques/T1499/002/)
+
+### Man in the Middle
+ARP poisoning redirects traffic through an attacker who sniffs and downgrades it.
+
+![Animated 3D stages of the Man in the Middle attack](assets/diagrams/attacks/mitm.svg)
+
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/Man%20in%20the%20Middle/index.html)** · ATT&CK: [T1557.002](https://attack.mitre.org/techniques/T1557/002/), [T1040](https://attack.mitre.org/techniques/T1040/), [T1557](https://attack.mitre.org/techniques/T1557/)
+
+### SQL Injection
+Input concatenated into a query changes what the database runs.
+
+![Animated 3D stages of the SQL Injection attack](assets/diagrams/attacks/sql-injection.svg)
+
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/SQL%20Injection/index.html)** · ATT&CK: [T1190](https://attack.mitre.org/techniques/T1190/), [T1213](https://attack.mitre.org/techniques/T1213/)
+
+### Trojan Horse
+A file that looks harmless installs itself and calls back to the attacker.
+
+![Animated 3D stages of the Trojan Horse attack](assets/diagrams/attacks/trojan-horse.svg)
+
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/Trojan%20Horse/index.html)** · ATT&CK: [T1566.001](https://attack.mitre.org/techniques/T1566/001/), [T1204.002](https://attack.mitre.org/techniques/T1204/002/), [T1547.001](https://attack.mitre.org/techniques/T1547/001/), [T1055](https://attack.mitre.org/techniques/T1055/), [T1071.001](https://attack.mitre.org/techniques/T1071/001/), [T1056.001](https://attack.mitre.org/techniques/T1056/001/), [T1113](https://attack.mitre.org/techniques/T1113/), [T1041](https://attack.mitre.org/techniques/T1041/)
+
+## Objectives
+- Show each of the seven attacks as a sequence of visible stages.
+- Explain each stage in plain and technical language.
+- Show a defence for each attack.
+- Run in a browser with no backend, using made-up data only.
+
+## Architecture
+![Animated 3D architecture diagram](assets/diagrams/architecture.svg)
+
+| Component | Role | Zone | Version |
+|---|---|---|---|
+| GitHub Pages | Serves static files | Hosting | Managed service |
+| Launch page | Links to simulations | Browser | HTML5 |
+| Simulation pages | Seven attack walkthroughs | Browser | HTML5 |
+| Inline CSS and JS | Layout and interaction | Browser | CSS3, ES2015+ |
+
+## Workflow
+![Animated 3D workflow diagram](assets/diagrams/workflow.svg)
+
+1. Open the launch page.
+2. Choose an attack.
+3. Read the explanation for the stage.
+4. Run the sandbox action.
+5. Watch the effect.
+6. Learn the defence.
+
+## Tech Stack
+| Tool | Version | Purpose |
 |---|---|---|
-| Structure | HTML5 | Semantic, accessible markup |
-| Styling | CSS3 (Flexbox/Grid) | Responsive, pixel-accurate UI recreation |
-| Behavior | Vanilla JavaScript (ES6+) | Interactivity without external dependencies |
-| Tooling | Git / GitHub Pages (optional) | Version control & static hosting for demos |
+| HTML | HTML5 | Structure |
+| CSS | CSS3 | Styling and layout |
+| JavaScript | ES2015 or later | Interaction |
+| Python | 3.x | Local web server |
+| Git and GitHub Pages | Current | Version control and hosting |
 
-> No frameworks, no build pipeline, and no backend - reducing the attack surface of the simulation platform itself to effectively zero.
-
-## 📁 Project Structure
-
+## Repository Structure
 ```
-cyber-attack-simulation/
-├── Simulations/
-│   ├── <attack-name-1>/
-│   │   └── index.html
-│   ├── <attack-name-1>/
-│   │   └── index.html
-│   └── ...
-└── README.md
-```
-
-## 🚀 Getting Started
-
-Clone the repository and open any simulation directly in your browser - no build step or server required.
-
-```bash
-git clone https://github.com/Janiru-Sudasinghe/Cyber-Attack-Simulation-Suite.git
-cd Cyber-Attack-Simulation-Suite
+appsec-attack-simulation-tool/
+├── index.html      # launch page
+├── Simulations/    # one folder per attack
+├── assets/         # diagrams, screenshots, demo note
+├── configs/        # not applicable
+├── detections/     # not applicable
+├── scripts/        # browser smoke test
+├── docs/           # setup, workflow, troubleshooting
+├── tests/          # test results
+├── README.md
+├── SECURITY.md
+├── CHANGELOG.md
+└── LICENSE
 ```
 
-Then simply open the desired HTML file in your browser, e.g.:
+## Prerequisites
+A modern browser. Git and Python 3 only if you run it locally. No accounts are needed to use the live pages.
 
-```bash
-open Simulations/<attack-name>/index.html
-```
+## Setup Guide
+1. Clone: `git clone https://github.com/Janiru-Sudasinghe/appsec-attack-simulation-tool.git`
+2. Enter the folder: `cd appsec-attack-simulation-tool`
+3. Serve it: `python -m http.server 8000` (on some systems `python3`).
+4. Check: `http://localhost:8000` shows seven simulations.
+5. To publish: repository **Settings → Pages → Deploy from a branch → main, / (root)**. Check: https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/ opens after the deployment finishes.
 
-Optionally, serve it locally for a more realistic experience:
+## Configuration
+Not applicable: the simulations have no configuration files.
 
-```bash
-python -m http.server 8000
-```
+## Usage
+Open the [live launch page](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/), pick an attack and follow the steps. Never type real credentials.
 
-Then visit `http://localhost:8000` in your browser.
+## Detections and MITRE ATT&CK Mapping
+| Detection | Data source | Technique ID | Tested result |
+|---|---|---|---|
+| AiTM Phishing | Not applicable: simulation only, no telemetry | [T1583.001](https://attack.mitre.org/techniques/T1583/001/), [T1566.002](https://attack.mitre.org/techniques/T1566/002/), [T1557](https://attack.mitre.org/techniques/T1557/), [T1111](https://attack.mitre.org/techniques/T1111/), [T1539](https://attack.mitre.org/techniques/T1539/), [T1550.004](https://attack.mitre.org/techniques/T1550/004/) | No detection to test |
+| Credential Stuffing | Not applicable: simulation only, no telemetry | [T1110.004](https://attack.mitre.org/techniques/T1110/004/), [T1090](https://attack.mitre.org/techniques/T1090/), [T1078](https://attack.mitre.org/techniques/T1078/) | No detection to test |
+| Cross-Site Scripting (XSS) | Not applicable: simulation only, no telemetry | [T1190](https://attack.mitre.org/techniques/T1190/), [T1059.007](https://attack.mitre.org/techniques/T1059/007/), [T1539](https://attack.mitre.org/techniques/T1539/) | No detection to test |
+| DoS and DDoS | Not applicable: simulation only, no telemetry | [T1583.005](https://attack.mitre.org/techniques/T1583/005/), [T1499.001](https://attack.mitre.org/techniques/T1499/001/), [T1498.002](https://attack.mitre.org/techniques/T1498/002/), [T1499.002](https://attack.mitre.org/techniques/T1499/002/) | No detection to test |
+| Man in the Middle | Not applicable: simulation only, no telemetry | [T1557.002](https://attack.mitre.org/techniques/T1557/002/), [T1040](https://attack.mitre.org/techniques/T1040/), [T1557](https://attack.mitre.org/techniques/T1557/) | No detection to test |
+| SQL Injection | Not applicable: simulation only, no telemetry | [T1190](https://attack.mitre.org/techniques/T1190/), [T1213](https://attack.mitre.org/techniques/T1213/) | No detection to test |
+| Trojan Horse | Not applicable: simulation only, no telemetry | [T1566.001](https://attack.mitre.org/techniques/T1566/001/), [T1204.002](https://attack.mitre.org/techniques/T1204/002/), [T1547.001](https://attack.mitre.org/techniques/T1547/001/), [T1055](https://attack.mitre.org/techniques/T1055/), [T1071.001](https://attack.mitre.org/techniques/T1071/001/), [T1056.001](https://attack.mitre.org/techniques/T1056/001/), [T1113](https://attack.mitre.org/techniques/T1113/), [T1041](https://attack.mitre.org/techniques/T1041/) | No detection to test |
 
-## 🧭 How to Use These Simulations
+## Testing and Results
+| Test (Chromium 159, headless) | Expected | Actual | Evidence |
+|---|---|---|---|
+| Load and click sample steps in all 7 pages at 1366×850 (Man in the Middle: load only) | No script errors | Passed after the Credential Stuffing fix | [tests](tests/README.md) |
+| Requests to other hosts during those runs | None | None seen | [tests](tests/README.md) |
+| Page width at 390 px, all 7 pages | No sideways scroll | 0 px overflow after the fix (4 pages overflowed before) | [tests](tests/README.md) |
 
-1. Present the simulation in a controlled training or classroom environment.
-2. Walk through the visual cues that would normally indicate a phishing or social-engineering attempt (mismatched URLs, urgency language, spoofed branding, etc.).
-3. Use the discussion points below (or your own) to reinforce awareness.
+Other browsers, real phones and accessibility have not been tested.
 
-### Discussion Points (customize per simulation)
-- What details give away that this is not the real site/email?
-- What should a user do if they encounter this in real life?
-- What organizational policies apply here (e.g., reporting phishing)?
+## Screenshots and Demo
+**AiTM Phishing**
 
-## 🖼️ Screenshots
+![Screenshot of the AiTM Phishing simulation](assets/screenshots/aitm-phishing.png)
 
-*(Add screenshots or GIFs of each simulation here once uploaded.)*
+**Credential Stuffing**
 
-## ⚖️ Ethical Use & Disclaimer
+![Screenshot of the Credential Stuffing simulation](assets/screenshots/credential-stuffing.png)
 
-This project is provided **strictly for educational and awareness purposes**. By using this repository, you agree that you will:
+**Cross-Site Scripting (XSS)**
 
-- **Not** deploy these simulations against real users without their informed consent (e.g., through an authorized internal phishing-awareness campaign).
-- **Not** use any part of this code to build tools intended to deceive, defraud, or harm others.
-- **Not** host these pages on domains designed to impersonate real organizations.
-- Use this project only within legal and ethical boundaries, such as internal security training approved by your organization.
+![Screenshot of the Cross-Site Scripting (XSS) simulation](assets/screenshots/xss.png)
 
-The author(s) of this repository assume no liability for misuse of this code.
+**DoS and DDoS**
 
-## 🔒 Security Model
+![Screenshot of the DoS and DDoS simulation](assets/screenshots/dos-ddos.png)
 
-Because this repository simulates attacks, it is held to a *higher* security bar than a typical static site:
+**Man in the Middle**
 
-- **No outbound network calls** - simulations must not `fetch()`, submit forms to, or load scripts from third-party or attacker-controlled domains.
-- **No credential capture** - any "login" or "input" field is cosmetic; submitted values are never stored, logged, or transmitted, and are cleared from memory after use.
-- **No real branding impersonation** - logos, names, and domains used in simulations are fictional or clearly marked as illustrative, avoiding trademark or brand-impersonation concerns.
-- **Isolated execution** - each simulation runs independently, so no simulation can affect another or the host page.
-- **Static analysis before merge** - contributions are reviewed for unintended network requests, tracking scripts, or obfuscated code prior to acceptance.
+![Screenshot of the Man in the Middle simulation](assets/screenshots/mitm.png)
 
-If you discover a way a simulation could be misused beyond its intended training context, please open a private security advisory rather than a public issue.
+**SQL Injection**
 
-## ✅ Testing & Quality Assurance
+![Screenshot of the SQL Injection simulation](assets/screenshots/sql-injection.png)
 
-| Check | Tool / Method | Status |
+**Trojan Horse**
+
+![Screenshot of the Trojan Horse simulation](assets/screenshots/trojan-horse.png)
+
+## Troubleshooting
+| Symptom | Cause | Fix |
 |---|---|---|
-| HTML validation | [W3C Validator](https://validator.w3.org/) | 🔲 |
-| Accessibility (a11y) | Lighthouse / axe | 🔲 |
-| Cross-browser rendering | Chrome, Firefox, Safari, Edge | 🔲 |
-| No external network calls | Manual review / DevTools Network tab | 🔲 |
-| Responsive layout | Mobile, tablet, desktop breakpoints | 🔲 |
+| Credential Stuffing step dots and proxy grid did not appear | First step was drawn before the dots existed, which stopped the start-up script | Create the dots first (fixed) |
+| AiTM, DoS, MITM and Trojan pages scrolled sideways on a phone | Wide grids and code blocks | Small-screen CSS (fixed) |
+| Text typed in the XSS sandbox could run as real HTML | Input was inserted with `innerHTML` unencoded | Always encode it; execution is now only simulated (fixed) |
+| Live links show 404 | GitHub Pages not enabled, or repository not renamed | Follow [setup](docs/setup.md) |
 
-*(Check off items as each simulation passes review.)*
+## Security and Ethics
+For education only. The pages are simulations with made-up data. Do not use them to deceive anyone or to collect information.
 
-## 📄 License
+Some pages, mainly AiTM, mention Microsoft sign-in names and a lookalike domain to show how such phishing looks. This project is not affiliated with or endorsed by Microsoft. Product names belong to their owners.
 
-This project is licensed under the [MIT License](LICENSE) - feel free to use and adapt it for your own security awareness initiatives, subject to the ethical use terms above.
+## Lessons Learned
+- Most of these attacks are a chain of stages, and a defence can break the chain at more than one point.
+- MFA alone may not stop AiTM phishing; phishing-resistant methods such as FIDO2 help.
+- Encoding output and using prepared statements separate data from code.
+- Start-up order and small screens need testing.
 
-## 👤 Author
+**Limitations:** the pages illustrate attacks and do not reproduce real network or system behaviour, so they produce no logs for detection work.
 
-**Janiru Sudasinghe**   
-[GitHub](https://github.com/Janiru-Sudasinghe) • [LinkedIn](https://www.linkedin.com/in/janiru-sudasinghe-7182b7186/) 
+## Roadmap
+- [ ] Add new attack simulations (for example ransomware, password spraying, CSRF)
+- [ ] Add a short quiz to each simulation
+- [ ] Write Sigma rules tested against real lab logs
+- [ ] Test in Firefox, Safari and on real phones
+- [ ] Run accessibility and HTML validation checks
 
----
+## References
+Suggested further reading (not used as sources when building):
+- [MITRE ATT&CK](https://attack.mitre.org/)
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)
+- [CISA](https://www.cisa.gov/)
+- [RFC 6797: HSTS](https://www.rfc-editor.org/rfc/rfc6797)
+- [RFC 4987: SYN flooding](https://www.rfc-editor.org/rfc/rfc4987)
 
-*Built for the security community - help people recognize attacks before they happen.*
+## Author
+**Janiru Sudasinghe** · [GitHub](https://github.com/Janiru-Sudasinghe) · [LinkedIn](https://www.linkedin.com/in/janiru-sudasinghe-7182b7186/)
+
+## License
+[MIT](LICENSE)

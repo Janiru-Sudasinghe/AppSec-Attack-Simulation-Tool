@@ -1,0 +1,1 @@
+{"steps": [{"name": "Baseline"}, {"name": "Botnet setup"}, {"name": "TCP SYN flood"}, {"name": "UDP amplification"}, {"name": "HTTP Slowloris"}, {"name": "Anycast scrubbing"}]}

@@ -595,6 +595,16 @@
             }
         }
     </style>
+<style>
+/* Small screens: stop wide content from scrolling the whole page */
+@media (max-width: 600px) {
+  * { min-width: 0 !important; }
+  .main-grid, .sandbox-container, .container, .main-container { grid-template-columns: minmax(0,1fr) !important; }
+  pre, table, .code-block, .terminal { max-width: 100%; overflow-x: auto; }
+  h1, h2, h3, p, li, code, span { overflow-wrap: anywhere; }
+  header, .header, .header-content, .button-group, .controls, .navigation-controls { flex-wrap: wrap; }
+}
+</style>
 </head>
 <body>
     <div class="container">

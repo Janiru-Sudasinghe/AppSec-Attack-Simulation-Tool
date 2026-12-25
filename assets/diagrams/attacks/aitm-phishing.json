@@ -1,0 +1,1 @@
+{"steps": [{"name": "Setup"}, {"name": "Proxy relay"}, {"name": "Credential capture"}, {"name": "MFA relay"}, {"name": "Session hijack"}, {"name": "FIDO2 defence"}]}

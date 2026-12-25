@@ -1120,13 +1120,13 @@
         // Sample breached credentials (simulated)
         const breachedCredentials = [
             { email: 'john.smith@example.com', password: 'Summer2023!' },
-            { email: 'sarah.jones@gmail.com', password: 'Password123' },
-            { email: 'mike.wilson@corp.com', password: 'Welcome2024' },
-            { email: 'emma.davis@tech.io', password: 'MySecure#Pass' },
-            { email: 'alex.brown@startup.co', password: 'Admin@123' },
-            { email: 'lisa.taylor@enterprise.com', password: 'Qwerty2024!' },
-            { email: 'david.miller@company.org', password: 'LetMeIn#99' },
-            { email: 'jennifer.white@biz.net', password: 'TrustNo1' }
+            { email: 'sarah.jones@example.com', password: 'Password123' },
+            { email: 'mike.wilson@example.com', password: 'Welcome2024' },
+            { email: 'emma.davis@example.com', password: 'MySecure#Pass' },
+            { email: 'alex.brown@example.com', password: 'Admin@123' },
+            { email: 'lisa.taylor@example.com', password: 'Qwerty2024!' },
+            { email: 'david.miller@example.com', password: 'LetMeIn#99' },
+            { email: 'jennifer.white@example.com', password: 'TrustNo1' }
         ];
 
         // Sample proxy IPs
@@ -1164,8 +1164,8 @@
                     <div class="code-block">
 <span class="comment"># Example combo list format (email:password)</span>
 john.smith@example.com:Summer2023!
-sarah.jones@gmail.com:Password123
-mike.wilson@corp.com:Welcome2024
+sarah.jones@example.com:Password123
+mike.wilson@example.com:Welcome2024
                     </div>
                     <strong>Why it matters:</strong> These credentials are from Company A, but attackers will test them against Company B, C, D... hoping users reused passwords.`
                 },
@@ -1335,8 +1335,8 @@ X-RateLimit-Remaining: 0
 
         // Initialize
         document.addEventListener('DOMContentLoaded', () => {
-            renderStep(0);
             generateStepIndicators();
+            renderStep(0);
             generateProxyNodes();
             setupScrollIndicator();
         });

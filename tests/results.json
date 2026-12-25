@@ -1,0 +1,67 @@
+{
+ "AiTM Phishing Attack": {
+  "ext": [],
+  "err": [],
+  "clicks": [
+   "nextStep() ok",
+   "submitCredentials() ok"
+  ],
+  "mobile_overflow": 0
+ },
+ "Credential Stuffing": {
+  "ext": [],
+  "err": [],
+  "clicks": [
+   "loadBreachData() ok",
+   "nextStep() ok",
+   "nextStep() ok",
+   "enableProxyRotation() ok",
+   "launchAttack() ok"
+  ],
+  "mobile_overflow": 0
+ },
+ "Cross Site Scripting (XSS)": {
+  "ext": [],
+  "err": [],
+  "clicks": [
+   "changeStep(1) ok",
+   "changeStep(1) ok"
+  ],
+  "mobile_overflow": 0
+ },
+ "DOS and DDOS": {
+  "ext": [],
+  "err": [],
+  "clicks": [
+   "nextStep() ok",
+   "executeCommand('botnet') ok",
+   "nextStep() ok",
+   "executeAttack('syn') ok"
+  ],
+  "mobile_overflow": 0
+ },
+ "Man in the Middle": {
+  "ext": [],
+  "err": [],
+  "clicks": [],
+  "mobile_overflow": 0
+ },
+ "SQL Injection": {
+  "ext": [],
+  "err": [],
+  "clicks": [
+   "##search-btn ok"
+  ],
+  "mobile_overflow": 0
+ },
+ "Trojan Horse": {
+  "ext": [],
+  "err": [],
+  "clicks": [
+   "executeStep1() ok",
+   "executeStep2() ok",
+   "executeStep3() ok"
+  ],
+  "mobile_overflow": 0
+ }
+}

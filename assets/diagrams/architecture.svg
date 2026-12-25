@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-317 -24 580 374" width="580" role="img" aria-label="Architecture: GitHub Pages to Launch page; Launch page to Simulation pages; Simulation pages to Inline CSS and JS">
+<style>text{font:600 13px sans-serif;fill:#e6edf3;text-anchor:middle}.l{fill:none;stroke:#58a6ff;stroke-width:2.5;stroke-dasharray:8 6;animation:f 1s linear infinite}.b{animation:b 3s ease-in-out infinite}@keyframes f{to{stroke-dashoffset:-14}}@keyframes b{50%{transform:translateY(-5px)}}@media(prefers-reduced-motion:reduce){.l,.b{animation:none}.p{display:none}}</style>
+<rect x="-317" y="-24" width="580" height="374" rx="12" fill="#0d1117"/>
+<polygon points="-280.6,176.0 -176.7,236.0 -176.7,222.0 -280.6,162.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="103.9,74.0 -176.7,236.0 -176.7,222.0 103.9,60.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="0.0,0.0 103.9,60.0 -176.7,222.0 -280.6,162.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.14"/>
+<polygon points="-145.5,254.0 -41.6,314.0 -41.6,300.0 -145.5,240.0" fill="#3fb950" stroke="#3fb950" fill-opacity="0.14"/>
+<polygon points="239.0,152.0 -41.6,314.0 -41.6,300.0 239.0,138.0" fill="#3fb950" stroke="#3fb950" fill-opacity="0.14"/>
+<polygon points="135.1,78.0 239.0,138.0 -41.6,300.0 -145.5,240.0" fill="#3fb950" stroke="#3fb950" fill-opacity="0.14"/>
+<path class="l" d="M-83.1,102.0 L145.5,126.0"/>
+<circle class="p" r="6" fill="#f0f6fc" opacity="0"><animateMotion path="M-83.1,102.0 L145.5,126.0" dur="2.0s" begin="0.0s" repeatCount="indefinite"/><set attributeName="opacity" to="1" begin="0.0s"/></circle>
+<path class="l" d="M145.5,126.0 L52.0,180.0"/>
+<circle class="p" r="6" fill="#f0f6fc" opacity="0"><animateMotion path="M145.5,126.0 L52.0,180.0" dur="2.0s" begin="0.4s" repeatCount="indefinite"/><set attributeName="opacity" to="1" begin="0.4s"/></circle>
+<path class="l" d="M52.0,180.0 L-41.6,234.0"/>
+<circle class="p" r="6" fill="#f0f6fc" opacity="0"><animateMotion path="M52.0,180.0 L-41.6,234.0" dur="2.0s" begin="0.8s" repeatCount="indefinite"/><set attributeName="opacity" to="1" begin="0.8s"/></circle>
+<g class="b" style="animation-delay:-0.0s">
+<polygon points="-124.7,108.0 -83.1,132.0 -83.1,102.0 -124.7,78.0" fill="#161b22" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="-41.6,108.0 -83.1,132.0 -83.1,102.0 -41.6,78.0" fill="#0d1117" stroke="#2f81f7" fill-opacity="1.0"/>
+<polygon points="-83.1,54.0 -41.6,78.0 -83.1,102.0 -124.7,78.0" fill="#2f81f7" stroke="#2f81f7" fill-opacity="0.45"/>
+</g>
+<g class="b" style="animation-delay:-0.4s">
+<polygon points="103.9,132.0 145.5,156.0 145.5,126.0 103.9,102.0" fill="#161b22" stroke="#3fb950" fill-opacity="1.0"/>
+<polygon points="187.1,132.0 145.5,156.0 145.5,126.0 187.1,102.0" fill="#0d1117" stroke="#3fb950" fill-opacity="1.0"/>
+<polygon points="145.5,78.0 187.1,102.0 145.5,126.0 103.9,102.0" fill="#3fb950" stroke="#3fb950" fill-opacity="0.45"/>
+</g>
+<g class="b" style="animation-delay:-0.8s">
+<polygon points="10.4,186.0 52.0,210.0 52.0,180.0 10.4,156.0" fill="#161b22" stroke="#3fb950" fill-opacity="1.0"/>
+<polygon points="93.5,186.0 52.0,210.0 52.0,180.0 93.5,156.0" fill="#0d1117" stroke="#3fb950" fill-opacity="1.0"/>
+<polygon points="52.0,132.0 93.5,156.0 52.0,180.0 10.4,156.0" fill="#3fb950" stroke="#3fb950" fill-opacity="0.45"/>
+</g>
+<g class="b" style="animation-delay:-1.2s">
+<polygon points="-83.1,240.0 -41.6,264.0 -41.6,234.0 -83.1,210.0" fill="#161b22" stroke="#3fb950" fill-opacity="1.0"/>
+<polygon points="0.0,240.0 -41.6,264.0 -41.6,234.0 0.0,210.0" fill="#0d1117" stroke="#3fb950" fill-opacity="1.0"/>
+<polygon points="-41.6,186.0 0.0,210.0 -41.6,234.0 -83.1,210.0" fill="#3fb950" stroke="#3fb950" fill-opacity="0.45"/>
+</g>
+<rect x="-139.1" y="41.0" width="112" height="22" rx="6" fill="#0d1117" stroke="#2f81f7"/><text x="-83.1" y="56.0">GitHub Pages</text>
+<rect x="93.5" y="65.0" width="104" height="22" rx="6" fill="#0d1117" stroke="#3fb950"/><text x="145.5" y="80.0">Launch page</text>
+<rect x="-20.0" y="119.0" width="144" height="22" rx="6" fill="#0d1117" stroke="#3fb950"/><text x="52.0" y="134.0">Simulation pages</text>
+<rect x="-117.6" y="173.0" width="152" height="22" rx="6" fill="#0d1117" stroke="#3fb950"/><text x="-41.6" y="188.0">Inline CSS and JS</text>
+<rect x="-292.6" y="225.0" width="128" height="22" rx="6" fill="#0d1117" stroke="#2f81f7"/><text x="-228.6" y="240.0">Static hosting</text>
+<rect x="-161.5" y="303.0" width="136" height="22" rx="6" fill="#0d1117" stroke="#3fb950"/><text x="-93.5" y="318.0">Visitor browser</text>
+</svg>

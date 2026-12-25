@@ -1,0 +1,1 @@
+{"zones": [{"name": "Static hosting", "nodes": ["GitHub Pages"]}, {"name": "Visitor browser", "nodes": ["Launch page", "Simulation pages", "Inline CSS and JS"]}], "links": [["GitHub Pages", "Launch page"], ["Launch page", "Simulation pages"], ["Simulation pages", "Inline CSS and JS"]]}

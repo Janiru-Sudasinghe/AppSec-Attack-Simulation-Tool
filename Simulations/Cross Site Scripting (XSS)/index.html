@@ -1164,7 +1164,8 @@ Content-Security-Policy: <span class="code-success">default-src 'self'</span>; s
             const commentDiv = document.createElement('div');
             commentDiv.className = 'comment';
 
-            let displayText = comment.text;
+            // Typed text is always encoded; the script execution shown here is simulated
+            let displayText = escapeHtml(comment.text);
             let textClass = 'comment-text';
 
             if (defensesOn && (comment.text.includes('<') || comment.text.includes('>'))) {
