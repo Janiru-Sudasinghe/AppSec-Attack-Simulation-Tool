@@ -40,49 +40,49 @@ A reverse proxy sits between the victim and the real sign-in page and takes the 
 
 ![Animated 3D stages of the AiTM Phishing attack](assets/diagrams/attacks/aitm-phishing.svg)
 
-**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/AiTM%20Phishing%20Attack/index.html)** · ATT&CK: [T1583.001](https://attack.mitre.org/techniques/T1583/001/), [T1566.002](https://attack.mitre.org/techniques/T1566/002/), [T1557](https://attack.mitre.org/techniques/T1557/), [T1111](https://attack.mitre.org/techniques/T1111/), [T1539](https://attack.mitre.org/techniques/T1539/), [T1550.004](https://attack.mitre.org/techniques/T1550/004/)
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/AppSec-Attack-Simulation-Tool/Simulations/AiTM%20Phishing%20Attack/index.html)** · ATT&CK: [T1583.001](https://attack.mitre.org/techniques/T1583/001/), [T1566.002](https://attack.mitre.org/techniques/T1566/002/), [T1557](https://attack.mitre.org/techniques/T1557/), [T1111](https://attack.mitre.org/techniques/T1111/), [T1539](https://attack.mitre.org/techniques/T1539/), [T1550.004](https://attack.mitre.org/techniques/T1550/004/)
 
 ### Credential Stuffing
 Passwords leaked elsewhere are replayed automatically against a login API.
 
 ![Animated 3D stages of the Credential Stuffing attack](assets/diagrams/attacks/credential-stuffing.svg)
 
-**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/Credential%20Stuffing/index.html)** · ATT&CK: [T1110.004](https://attack.mitre.org/techniques/T1110/004/), [T1090](https://attack.mitre.org/techniques/T1090/), [T1078](https://attack.mitre.org/techniques/T1078/)
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/AppSec-Attack-Simulation-Tool/Simulations/Credential%20Stuffing/index.html)** · ATT&CK: [T1110.004](https://attack.mitre.org/techniques/T1110/004/), [T1090](https://attack.mitre.org/techniques/T1090/), [T1078](https://attack.mitre.org/techniques/T1078/)
 
 ### Cross-Site Scripting (XSS)
 Unencoded user input becomes script in another visitor's browser.
 
 ![Animated 3D stages of the Cross-Site Scripting (XSS) attack](assets/diagrams/attacks/xss.svg)
 
-**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/Cross%20Site%20Scripting%20%28XSS%29/index.html)** · ATT&CK: [T1190](https://attack.mitre.org/techniques/T1190/), [T1059.007](https://attack.mitre.org/techniques/T1059/007/), [T1539](https://attack.mitre.org/techniques/T1539/)
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/AppSec-Attack-Simulation-Tool/Simulations/Cross%20Site%20Scripting%20%28XSS%29/index.html)** · ATT&CK: [T1190](https://attack.mitre.org/techniques/T1190/), [T1059.007](https://attack.mitre.org/techniques/T1059/007/), [T1539](https://attack.mitre.org/techniques/T1539/)
 
 ### DoS and DDoS
 A botnet exhausts connections, bandwidth and threads.
 
 ![Animated 3D stages of the DoS and DDoS attack](assets/diagrams/attacks/dos-ddos.svg)
 
-**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/DOS%20and%20DDOS/index.html)** · ATT&CK: [T1583.005](https://attack.mitre.org/techniques/T1583/005/), [T1499.001](https://attack.mitre.org/techniques/T1499/001/), [T1498.002](https://attack.mitre.org/techniques/T1498/002/), [T1499.002](https://attack.mitre.org/techniques/T1499/002/)
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/AppSec-Attack-Simulation-Tool/Simulations/DOS%20and%20DDOS/index.html)** · ATT&CK: [T1583.005](https://attack.mitre.org/techniques/T1583/005/), [T1499.001](https://attack.mitre.org/techniques/T1499/001/), [T1498.002](https://attack.mitre.org/techniques/T1498/002/), [T1499.002](https://attack.mitre.org/techniques/T1499/002/)
 
 ### Man in the Middle
 ARP poisoning redirects traffic through an attacker who sniffs and downgrades it.
 
 ![Animated 3D stages of the Man in the Middle attack](assets/diagrams/attacks/mitm.svg)
 
-**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/Man%20in%20the%20Middle/index.html)** · ATT&CK: [T1557.002](https://attack.mitre.org/techniques/T1557/002/), [T1040](https://attack.mitre.org/techniques/T1040/), [T1557](https://attack.mitre.org/techniques/T1557/)
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/AppSec-Attack-Simulation-Tool/Simulations/Man%20in%20the%20Middle/index.html)** · ATT&CK: [T1557.002](https://attack.mitre.org/techniques/T1557/002/), [T1040](https://attack.mitre.org/techniques/T1040/), [T1557](https://attack.mitre.org/techniques/T1557/)
 
 ### SQL Injection
 Input concatenated into a query changes what the database runs.
 
 ![Animated 3D stages of the SQL Injection attack](assets/diagrams/attacks/sql-injection.svg)
 
-**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/SQL%20Injection/index.html)** · ATT&CK: [T1190](https://attack.mitre.org/techniques/T1190/), [T1213](https://attack.mitre.org/techniques/T1213/)
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/AppSec-Attack-Simulation-Tool/Simulations/SQL%20Injection/index.html)** · ATT&CK: [T1190](https://attack.mitre.org/techniques/T1190/), [T1213](https://attack.mitre.org/techniques/T1213/)
 
 ### Trojan Horse
 A file that looks harmless installs itself and calls back to the attacker.
 
 ![Animated 3D stages of the Trojan Horse attack](assets/diagrams/attacks/trojan-horse.svg)
 
-**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/Simulations/Trojan%20Horse/index.html)** · ATT&CK: [T1566.001](https://attack.mitre.org/techniques/T1566/001/), [T1204.002](https://attack.mitre.org/techniques/T1204/002/), [T1547.001](https://attack.mitre.org/techniques/T1547/001/), [T1055](https://attack.mitre.org/techniques/T1055/), [T1071.001](https://attack.mitre.org/techniques/T1071/001/), [T1056.001](https://attack.mitre.org/techniques/T1056/001/), [T1113](https://attack.mitre.org/techniques/T1113/), [T1041](https://attack.mitre.org/techniques/T1041/)
+**[▶ Run this simulation live](https://janiru-sudasinghe.github.io/AppSec-Attack-Simulation-Tool/Simulations/Trojan%20Horse/index.html)** · ATT&CK: [T1566.001](https://attack.mitre.org/techniques/T1566/001/), [T1204.002](https://attack.mitre.org/techniques/T1204/002/), [T1547.001](https://attack.mitre.org/techniques/T1547/001/), [T1055](https://attack.mitre.org/techniques/T1055/), [T1071.001](https://attack.mitre.org/techniques/T1071/001/), [T1056.001](https://attack.mitre.org/techniques/T1056/001/), [T1113](https://attack.mitre.org/techniques/T1113/), [T1041](https://attack.mitre.org/techniques/T1041/)
 
 ## Objectives
 - Show each of the seven attacks as a sequence of visible stages.
@@ -121,7 +121,7 @@ A file that looks harmless installs itself and calls back to the attacker.
 
 ## Repository Structure
 ```
-appsec-attack-simulation-tool/
+AppSec-Attack-Simulation-Tool/
 ├── index.html      # launch page
 ├── Simulations/    # one folder per attack
 ├── assets/         # diagrams, screenshots, demo note
@@ -140,17 +140,17 @@ appsec-attack-simulation-tool/
 A modern browser. Git and Python 3 only if you run it locally. No accounts are needed to use the live pages.
 
 ## Setup Guide
-1. Clone: `git clone https://github.com/Janiru-Sudasinghe/appsec-attack-simulation-tool.git`
-2. Enter the folder: `cd appsec-attack-simulation-tool`
+1. Clone: `git clone https://github.com/Janiru-Sudasinghe/AppSec-Attack-Simulation-Tool.git`
+2. Enter the folder: `cd AppSec-Attack-Simulation-Tool`
 3. Serve it: `python -m http.server 8000` (on some systems `python3`).
 4. Check: `http://localhost:8000` shows seven simulations.
-5. To publish: repository **Settings → Pages → Deploy from a branch → main, / (root)**. Check: https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/ opens after the deployment finishes.
+5. To publish: repository **Settings → Pages → Deploy from a branch → main, / (root)**. Check: https://janiru-sudasinghe.github.io/AppSec-Attack-Simulation-Tool/ opens after the deployment finishes.
 
 ## Configuration
 Not applicable: the simulations have no configuration files.
 
 ## Usage
-Open the [live launch page](https://janiru-sudasinghe.github.io/appsec-attack-simulation-tool/), pick an attack and follow the steps. Never type real credentials.
+Open the [live launch page](https://janiru-sudasinghe.github.io/AppSec-Attack-Simulation-Tool/), pick an attack and follow the steps. Never type real credentials.
 
 ## Detections and MITRE ATT&CK Mapping
 | Detection | Data source | Technique ID | Tested result |
@@ -238,7 +238,7 @@ Suggested further reading (not used as sources when building):
 - [RFC 4987: SYN flooding](https://www.rfc-editor.org/rfc/rfc4987)
 
 ## Author
-**Janiru Sudasinghe** · [GitHub](https://github.com/Janiru-Sudasinghe) · [LinkedIn](https://www.linkedin.com/in/janiru-sudasinghe-7182b7186/)
+**Janiru Sudasinghe**: [GitHub](https://github.com/Janiru-Sudasinghe) · [LinkedIn](https://www.linkedin.com/in/janiru-sudasinghe/)
 
 ## License
-[MIT](LICENSE)
+Released under the [MIT License](LICENSE).
